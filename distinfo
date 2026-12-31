@@ -1,0 +1,8 @@
+$NetBSD$
+
+BLAKE2s (claude-code-linux-x64-2.1.332.tgz) = 6df3e2f562d7c98952cc7fd931b1f6250e853f3c1c1e7c73e65e6805bf84ad48
+SHA512 (claude-code-linux-x64-2.1.332.tgz) = 7f8256873c18bad2481d2702eff75838f5fab36f2db7b6400e1b0e8bccf0387ab97c53c4b94782861d8d31f8a74a0d06ad472463169e79b0b88740ea88accb73
+Size (claude-code-linux-x64-2.1.332.tgz) = 186117258 bytes
+BLAKE2s (ws-8.21.3.tgz) = 0b4b67bf62e77e212201a64cdc65a1c459d0cc4385bd0b4e08bfac9362fdd59f
+SHA512 (ws-8.21.3.tgz) = db4d5367f90f5b1a0faff38a5a3aae651d5258a5dcbf1747f9ed71af1f3d6f761b9b32cc1422df9da1b51c52205b324e11667b32fa4afbea1d66e7e0611e7447
+Size (ws-8.21.3.tgz) = 35016 bytes
